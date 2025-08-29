@@ -1,2 +1,10 @@
-# MBA_John
-Aprendendo Git e Github
+# MBA\_John
+
+
+
+Aprendendo Git e GitHub
+
+
+
+Atualizando meu arquivo pela primeira vez.
+
